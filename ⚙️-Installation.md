@@ -1,4 +1,3 @@
-# ⚙️ Installation
 
 Follow these steps to install and run the DNA methylation analysis pipeline in the `DRD_2025_Project` repository.
 
